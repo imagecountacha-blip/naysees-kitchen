@@ -1,20 +1,12 @@
-NAYSEE'S KITCHEN — ANDROID APK PREPARATION
+NAYSEE'S KITCHEN — VISUAL REFRESH
 
-The app icons (192x192 and 512x512) use the exact Naysee's Cozy Rainy Kitchen artwork uploaded by the user, resized without changing its design.
+This package contains the updated web game for GitHub Pages/PWA. It uses the exact cover artwork supplied by the user as the in-game hero image and app icon (resized only for icon dimensions).
 
-IMPORTANT: These files are not an APK yet. To create an Android APK using PWABuilder, the game must first be published at a public HTTPS address.
+UPLOAD
+1. Extract this ZIP.
+2. In the existing GitHub repository, choose Add file > Upload files.
+3. Upload/replace all files and folders in this package, including cover.webp and both icon PNGs.
+4. Commit changes. GitHub Pages will redeploy automatically.
+5. On Android Chrome, reload the site. If an old version remains, clear the site's cached data or wait for the service worker update.
 
-NEXT STEPS:
-1. Sign in at https://github.com/ and create a public repository, for example: naysees-kitchen.
-2. Upload ALL files in this folder to the repository root (index.html, manifest.json, sw.js, icon-192.png, icon-512.png).
-3. Open Settings > Pages. Under Build and deployment, choose Deploy from a branch; select main and /(root), then Save.
-4. Wait for GitHub Pages to publish the site. Open the published HTTPS address and check that the game works.
-5. Open https://www.pwabuilder.com/ and enter the published HTTPS address.
-6. Follow PWABuilder's Android package flow. Review package details and signing options; generate the APK/AAB if offered.
-7. Install the APK on your Android phone. Android may ask you to allow installation from the browser or file manager you used. Only install an APK you generated yourself and trust.
-
-NOTES:
-- PWABuilder's interface and available Android output options may change.
-- A release APK may require signing. Keep the signing key/private key safe.
-- This is still a prototype game, not a finished commercial game.
-- The current game saves progress in browser local storage. Data may not automatically transfer between different browsers or app packages.
+The site is still a PWA/web game, not a signed native APK. APK packaging is a separate next step after confirming the updated website works.
