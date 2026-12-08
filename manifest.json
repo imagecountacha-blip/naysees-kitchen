@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Naysee's Kitchen \u2014 Restaurant Story Simulator",
+  "short_name": "Naysee's Kitchen",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff7e9",
+  "theme_color": "#7d6657",
+  "description": "A cozy bakery story simulator set in a quiet English town.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
